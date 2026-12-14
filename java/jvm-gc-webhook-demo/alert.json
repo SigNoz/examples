@@ -1,0 +1,12 @@
+{
+  "version": "4",
+  "receiver": "gc-demo",
+  "status": "firing",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {"alertname": "High GC pause", "service": "gc-demo"},
+      "annotations": {"summary": "GC pause exceeded the demo threshold"}
+    }
+  ]
+}
